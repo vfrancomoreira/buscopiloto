@@ -1,0 +1,25 @@
+:root { --fg:#1f2328; --muted:#656d76; --line:#d8dee4; --accent:#6e40c9; --bg:#fff; --soft:#f6f8fa; }
+@media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --accent:#a371f7; --bg:#0d1117; --soft:#161b22; } }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; font:16px/1.55 system-ui, sans-serif; color:var(--fg); background:var(--bg); }
+header { display:flex; justify-content:flex-end; align-items:center; gap:12px; padding:12px 16px; font-size:13px; color:var(--muted); }
+main { max-width:680px; margin:0 auto; padding:0 16px 32px; }
+h1 { text-align:center; font-size:clamp(40px, 10vw, 68px); letter-spacing:-2px; margin:16vh 0 24px; }
+h1 span { color:var(--accent); }
+.box { display:flex; align-items:center; gap:10px; border:1px solid var(--line); border-radius:999px; padding:12px 18px; background:var(--bg); }
+.box:focus-within, .box:hover { box-shadow:0 2px 10px rgb(0 0 0 / .18); }
+.box svg { width:20px; height:20px; fill:none; stroke:var(--muted); stroke-width:2; flex:none; }
+input { flex:1; min-width:0; border:0; outline:0; font:inherit; color:inherit; background:transparent; }
+.actions { display:flex; justify-content:center; gap:10px; margin-top:20px; }
+button { font:inherit; font-size:14px; padding:8px 18px; border-radius:6px; border:1px solid var(--line); background:var(--soft); color:inherit; cursor:pointer; }
+button:disabled { opacity:.5; cursor:default; }
+#info { text-align:center; font-size:13px; color:var(--muted); }
+body.home #thread { display:none; }
+body:not(.home) h1 { margin:0 0 16px; font-size:28px; text-align:left; letter-spacing:-1px; }
+body:not(.home) form { position:sticky; bottom:0; background:var(--bg); padding:12px 0; }
+body:not(.home) .actions { margin-top:8px; }
+.question { font-size:20px; font-weight:600; margin:24px 0 8px; overflow-wrap:anywhere; }
+.answer { white-space:pre-wrap; overflow-wrap:anywhere; }
+.answer pre { background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:12px; overflow-x:auto; white-space:pre; }
+.error { color:#cf222e; }

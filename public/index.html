@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buscopiloto</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="home">
+  <header>
+    <span id="badge"></span>
+    <button id="new" type="button">Nova conversa</button>
+  </header>
+  <main>
+    <h1>Busco<span>piloto</span></h1>
+    <section id="thread" aria-live="polite"></section>
+    <form id="form">
+      <div class="box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>
+        <input id="q" autocomplete="off" placeholder="Pergunte qualquer coisa" aria-label="Pergunta" autofocus>
+      </div>
+      <div class="actions">
+        <button id="send">Perguntar</button>
+        <button id="stop" type="button" hidden>Parar</button>
+      </div>
+    </form>
+    <p id="info"></p>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
